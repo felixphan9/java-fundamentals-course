@@ -183,8 +183,6 @@ public class CaesarBreaker {
     
     public static void main(String[] args) {
         CaesarBreaker cb = new CaesarBreaker();
-        CaesarCipher cc = new CaesarCipher();
-
         // FileResource fr = new FileResource();
         // String message = fr.asString();
         // System.out.println("Original Message: " + message);

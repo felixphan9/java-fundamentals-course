@@ -8,18 +8,24 @@ public class WordLengths {
         
         for (String word : resource.words()) {
             int wordLengths = word.length();
+            // Bỏ qua nếu là chuỗi rỗng
+            if (wordLengths == 0) {
+                continue;
+            }
+
             char ch = word.charAt(0);
             if (!Character.isLetter(ch)) {
                 wordLengths --;
             }
-            ch = word.charAt(wordLengths - 1);
-            if (!Character.isLetter(ch)) {
+
+            ch = word.charAt(word.length() - 1);
+            if (word.length() > 1 & !Character.isLetter(ch)) {
                 wordLengths --;
             }
             if (wordLengths >= 30) {
                 counts[30]++;
             }
-            else {
+            else if (wordLengths > 0) { // Đảm bảo độ dài > 0 mới cộng vào mảng
                 counts[wordLengths]++;
             }
         }

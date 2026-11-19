@@ -1,5 +1,4 @@
 package wordplay;
-import edu.duke.*;
 
 public class WordPlay {
     public boolean isVowel(char ch) {
